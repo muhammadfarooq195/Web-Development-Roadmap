@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Day 08 CSS Positioning: Sticky navigation and layered hero section for Barakode Digital Agency.">
+  <title>Day 08 — Sticky Nav &amp; Layered Hero | Barakode Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-top">
+    <div class="container">
+      <p class="brand-title">Barakode Digital Agency</p>
+      <p class="brand-subtitle">Frontend Engineering &amp; Technical SEO Studio</p>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Main Navigation">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="#hero">Overview</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="../day-07/index.html">Day 07</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="hero" class="hero-wrapper">
+      <span class="hero-badge">Available for Q1 Projects</span>
+
+      <div class="hero-content">
+        <h1>Reliable Web Architecture Built for Speed &amp; Clarity</h1>
+        <p>We engineer accessible, search-friendly websites using semantic HTML and predictable CSS layouts.</p>
+        <p><a class="hero-btn" href="#services">Explore Our Services</a></p>
+      </div>
+
+      <div class="hero-layer-card">
+        <p><strong>Core Standard:</strong> 100% Semantic HTML5 + WCAG Keyboard Accessibility</p>
+      </div>
+    </section>
+
+    <section id="services" class="content-section">
+      <h2>Our Core Services</h2>
+
+      <article class="service-box">
+        <h3>1. Custom Frontend Web Development</h3>
+        <p>Clean multi-page websites and client portals engineered with modern web standards.</p>
+      </article>
+
+      <article class="service-box">
+        <h3>2. Accessible UI/UX Design Systems</h3>
+        <p>Consistent color contrast, clear typography, and effortless keyboard navigation.</p>
+      </article>
+
+      <article class="service-box">
+        <h3>3. Technical SEO &amp; Site Structure</h3>
+        <p>Logical heading hierarchy, fast load times, and crawlable site architecture.</p>
+      </article>
+    </section>
+
+    <section id="workflow" class="content-section">
+      <h2>How We Deliver Projects</h2>
+      <p>Every project goes through discovery, semantic structuring, box-model spacing, and multi-device testing before launch.</p>
+      <p class="sr-spacer" aria-hidden="true">Reserved layout space using visibility hidden.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Barakode Digital Agency. All rights reserved.</p>
+      <p><a href="#hero">Back to Top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
