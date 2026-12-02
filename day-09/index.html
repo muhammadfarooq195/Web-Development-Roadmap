@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Day 09 CSS Flexbox: Responsive navigation bar and service card row for Barakode Digital Agency.">
+  <title>Day 09 — Flexbox Navigation &amp; Cards | Barakode Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="brand-group">
+        <p class="brand-title">Barakode Digital Agency</p>
+        <p class="brand-tagline">Web Engineering &amp; Technical SEO</p>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Services</a></li>
+          <li><a href="../day-08/index.html">Day 08</a></li>
+          <li><a href="../day-07/index.html">Day 07</a></li>
+          <li><a href="../day-05/index.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-section">
+      <h1>Our Core Digital Services</h1>
+      <p>Built using CSS Flexbox so the navigation bar and service cards align cleanly and wrap naturally across every screen size.</p>
+    </section>
+
+    <section class="cards-row" aria-label="Service Packages">
+      <article class="service-card">
+        <div class="card-body">
+          <h2>1. Web Development</h2>
+          <p>We engineer fast, semantic, and accessible websites tailored to modern business goals.</p>
+          <ul>
+            <li>Semantic HTML5 &amp; CSS3</li>
+            <li>Responsive Multi-Page Sites</li>
+            <li>Core Web Vitals Tuning</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="card-btn" href="../day-05/index.html">Request a Quote</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="card-body">
+          <h2>2. UI/UX Design Systems</h2>
+          <p>Consistent color palettes, readable typography, and keyboard-friendly interface components.</p>
+          <ul>
+            <li>Reusable Component Kits</li>
+            <li>WCAG Contrast Audits</li>
+            <li>Interactive Wireframes</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="card-btn" href="../day-05/index.html">Book Consultation</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="card-body">
+          <h2>3. Technical SEO</h2>
+          <p>Clean document hierarchy, descriptive metadata, and crawlable site architecture for better rankings.</p>
+          <ul>
+            <li>Heading &amp; Landmark Audits</li>
+            <li>Metadata Optimization</li>
+            <li>Internal Linking Structure</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <a class="card-btn" href="../day-05/index.html">Schedule SEO Audit</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Barakode Digital Agency. All rights reserved.</p>
+      <p><a href="index.html">Back to Top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
