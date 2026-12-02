@@ -60,16 +60,20 @@ body {
 
 .nav-links a:link,
 .nav-links a:visited {
-  color: #ffffff;
+  display: inline-block;
+  color: #2dd4bf;
   text-decoration: none;
   font-weight: bold;
   font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
 }
 
 .nav-links a:hover,
 .nav-links a:focus {
-  color: #2dd4bf;
-  text-decoration: underline;
+  color: #ffffff;
+  background-color: #027b6b;
+  box-shadow: 0 4px 12px rgba(72, 221, 201, 0.35);
 }
 
 .intro-section {
@@ -103,13 +107,19 @@ body {
   border: 1px solid #cbd5e1;
   border-top: 5px solid #0d9488;
   padding: 22px;
+  border-radius: 8px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-.card-body h2 {
-  font-size: 20px;
-  color: #0f766e;
-  margin: 0 0 10px 0;
+.service-card:hover {
+  border-color: #2dd4bf;
+  box-shadow: 0 0 22px rgba(13, 148, 136, 0.3);
+  transform: translateY(-3px);
 }
+
+
+
+
 
 .card-body p {
   margin: 0 0 12px 0;
@@ -161,11 +171,18 @@ body {
 
 .site-footer a:link,
 .site-footer a:visited {
+  display: inline-block;
   color: #2dd4bf;
   text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 6px;
 }
 
 .site-footer a:hover,
 .site-footer a:focus {
-  text-decoration: underline;
+  color: #ffffff;
+  background-color: #18897a;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(45, 212, 191, 0.35);
 }
