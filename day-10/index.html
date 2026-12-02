@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Day 10 CSS Grid: Responsive project gallery for Barakode Digital Agency.">
+  <title>Day 10 — Responsive Project Gallery | Barakode Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-flex">
+      <div>
+        <p class="brand-title">Barakode Digital Agency</p>
+        <p class="brand-subtitle">Frontend Engineering &amp; Technical SEO</p>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Projects</a></li>
+          <li><a href="../day-09/index.html">Day 09</a></li>
+          <li><a href="../day-08/index.html">Day 08</a></li>
+          <li><a href="../day-05/index.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-section">
+      <h1>Featured Project Gallery</h1>
+      <p>Built with CSS Grid <strong>repeat(auto-fit, minmax(260px, 1fr))</strong> so project columns adjust automatically to any screen width.</p>
+    </section>
+
+    <section class="featured-area" aria-label="Spotlight Case Study">
+      <div class="area-title">
+        <span class="tag">Grid Areas Spotlight</span>
+        <h2>Enterprise Client Portal Architecture</h2>
+      </div>
+      <div class="area-details">
+        <p>A multi-page accessible web portal engineered with semantic landmarks, keyboard navigation, and fast load performance.</p>
+      </div>
+      <div class="area-stats">
+        <p><strong>99/100</strong> Lighthouse Accessibility</p>
+        <p><strong>2.4x</strong> Faster Onboarding</p>
+      </div>
+    </section>
+
+    <section class="project-grid" aria-label="Client Projects">
+      <article class="project-card">
+        <div class="card-thumb thumb-teal">E-Commerce</div>
+        <div class="card-content">
+          <h3>1. GreenLeaf Organic Store</h3>
+          <p>Accessible organic grocery storefront with structured product categories and fast search.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-thumb thumb-navy">Real Estate</div>
+        <div class="card-content">
+          <h3>2. Apex Real Estate Portal</h3>
+          <p>Property discovery platform with multi-criteria location, price, and bedroom filters.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-thumb thumb-slate">FinTech</div>
+        <div class="card-content">
+          <h3>3. NovaPay Client Dashboard</h3>
+          <p>Clean financial reporting interface with high-contrast typography and clear data hierarchy.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-thumb thumb-navy">Healthcare</div>
+        <div class="card-content">
+          <h3>4. CarePoint Clinic Booking</h3>
+          <p>Keyboard-friendly appointment booking flow with clear form labels and native validation.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-thumb thumb-slate">EdTech</div>
+        <div class="card-content">
+          <h3>5. SkillForge Learning Hub</h3>
+          <p>Structured course catalog and student progress tracker built on semantic HTML5.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-thumb thumb-teal">Technical SEO</div>
+        <div class="card-content">
+          <h3>6. SwiftLogistics Site Audit</h3>
+          <p>Complete heading hierarchy, metadata, and internal linking overhaul for organic growth.</p>
+          <a class="project-link" href="../day-05/index.html">View Case Study</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Barakode Digital Agency. All rights reserved.</p>
+      <p><a href="index.html">Back to Top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
