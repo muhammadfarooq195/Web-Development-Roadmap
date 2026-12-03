@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive CSS Grid Layout and Track Alignment Guide by Barakode Digital Agency.">
+  <title>CSS Grid Alignment Guide | Barakode Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="brand-group">
+        <p class="brand-title">Barakode Digital Agency</p>
+        <p class="brand-subtitle">Modern CSS Grid &amp; Layout Architecture</p>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about-grid">About Grid</a></li>
+          <li><a href="#grid-showcase">Alignment Demo</a></li>
+          <li><a href="#grid-rules">Key Rules</a></li>
+          <li><a href="#site-footer">Footer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about-grid" class="about-section">
+      <span class="section-badge">2D Layout System</span>
+      <h1>Understanding CSS Grid &amp; Track Alignment</h1>
+      <p class="lead-text">
+        CSS Grid is a two-dimensional layout system that organizes content into structured rows and columns. Unlike one-dimensional layouts, Grid lets you control both horizontal tracks and vertical alignment at the same time.
+      </p>
+
+      <div class="info-grid">
+        <article class="info-card">
+          <h2>1. Grid Container &amp; Tracks</h2>
+          <p>Setting <strong>display: grid</strong> turns any parent box into a grid container, dividing space into clean horizontal rows and vertical columns.</p>
+        </article>
+
+        <article class="info-card">
+          <h2>2. Flexible Track Sizing</h2>
+          <p>Using percentage widths, <strong>fr</strong> units, or <strong>minmax()</strong> lets columns adapt cleanly across desktop, tablet, and mobile screens.</p>
+        </article>
+
+        <article class="info-card">
+          <h2>3. Horizontal Track Alignment</h2>
+          <p>When columns do not fill 100% of the container width, <strong>justify-content</strong> positions the entire column group left, center, right, or spaced apart.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="grid-showcase" class="showcase-section">
+      <div class="section-header">
+        <h2>CSS Grid Track Alignment Showcase</h2>
+        <p>Five horizontal grid rows with two <strong>36%</strong> column tracks demonstrating live <strong>justify-content</strong> positioning inside a single grid chart.</p>
+      </div>
+
+      <div class="real-grid-chart">
+        <div class="grid-row align-start">
+          <div class="grid-box box-teal">
+            <code>justify-content: start;</code>
+            <span>Columns align to the left start edge</span>
+          </div>
+          <div class="grid-box box-navy">
+            <code>Track 02 — Start</code>
+            <span>Extra space remains on the right</span>
+          </div>
+        </div>
+
+        <div class="grid-row align-center">
+          <div class="grid-box box-navy">
+            <code>justify-content: center;</code>
+            <span>Columns pack at the horizontal center</span>
+          </div>
+          <div class="grid-box box-teal">
+            <code>Track 02 — Center</code>
+            <span>Equal space on both outer sides</span>
+          </div>
+        </div>
+
+        <div class="grid-row align-end">
+          <div class="grid-box box-teal">
+            <code>justify-content: end;</code>
+            <span>Columns align to the right end edge</span>
+          </div>
+          <div class="grid-box box-slate">
+            <code>Track 02 — End</code>
+            <span>Extra space shifts to the left</span>
+          </div>
+        </div>
+
+        <div class="grid-row align-around">
+          <div class="grid-box box-slate">
+            <code>justify-content: space-around;</code>
+            <span>Equal spacing around each column</span>
+          </div>
+          <div class="grid-box box-teal">
+            <code>Track 02 — Around</code>
+            <span>Outer gaps equal half the inner gap</span>
+          </div>
+        </div>
+
+        <div class="grid-row align-between">
+          <div class="grid-box box-navy">
+            <code>justify-content: space-between;</code>
+            <span>First column anchors flush left</span>
+          </div>
+          <div class="grid-box box-teal">
+            <code>Track 02 — Between</code>
+            <span>Second column anchors flush right</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="grid-rules" class="summary-banner">
+      <h2>When to Use Grid vs. Flexbox</h2>
+      <p>Use <strong>Flexbox</strong> for single-row navigation bars and button groups, and use <strong>CSS Grid</strong> when you need structured two-dimensional rows, columns, and precise track alignment.</p>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">Barakode Digital Agency</p>
+        <p>Engineering accessible, responsive, and standards-driven web interfaces.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h3>Quick Sections</h3>
+        <ul>
+          <li><a href="#about-grid">About CSS Grid</a></li>
+          <li><a href="#grid-showcase">5 Alignment Rows</a></li>
+          <li><a href="#grid-rules">Grid vs Flexbox</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-action">
+        <p>&copy; 2026 Barakode Digital Agency. All rights reserved.</p>
+        <p><a class="top-link" href="#about-grid">Back to Top</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
