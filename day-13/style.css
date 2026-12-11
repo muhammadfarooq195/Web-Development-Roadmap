@@ -141,7 +141,6 @@ textarea:focus-visible {
   font-size: var(--text-sm);
   padding: 7px var(--space-sm);
   border-radius: var(--radius-md);
-  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .nav-links a:hover,
@@ -153,7 +152,7 @@ textarea:focus-visible {
 }
 
 .nav-links a:active {
-  transform: translateY(1px);
+  background-color: var(--color-primary-dark);
   box-shadow: none;
 }
 
@@ -224,7 +223,6 @@ textarea:focus-visible {
   text-decoration: none;
   padding: var(--space-sm) var(--space-lg);
   border-radius: var(--radius-md);
-  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .cta-button:hover,
@@ -234,7 +232,7 @@ textarea:focus-visible {
 }
 
 .cta-button:active {
-  transform: translateY(1px);
+  background-color: var(--color-secondary);
   box-shadow: none;
 }
 
@@ -249,7 +247,6 @@ textarea:focus-visible {
   text-decoration: none;
   padding: 9px var(--space-lg);
   border-radius: var(--radius-md);
-  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .secondary-button:hover,
@@ -260,7 +257,7 @@ textarea:focus-visible {
 }
 
 .secondary-button:active {
-  transform: translateY(1px);
+  background-color: var(--color-accent-hover);
   box-shadow: none;
 }
 
@@ -319,20 +316,18 @@ textarea:focus-visible {
 
 .service-card {
   background-color: var(--color-surface);
-  border: 1px solid var( --color-accent --color-accent);
+  border: 1px solid var(--color-accent);
   border-top: 5px solid var(--color-accent);
   border-radius: var(--radius-lg);
   padding: var(--space-lg);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .service-card:hover {
   border-color: var(--color-primary);
   box-shadow: var(--shadow-card);
-  transform: translateY(-3px);
 }
 
 .card-step {
@@ -442,15 +437,12 @@ textarea:focus-visible {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .project-card:hover {
   border-color: var(--color-primary);
   box-shadow: var(--shadow-card);
-  transform: translateY(-3px);
 }
-
 
 .project-banner {
   padding: var(--space-md) var(--space-lg);
@@ -464,7 +456,6 @@ textarea:focus-visible {
 .banner-slate {
   background-color: var(--color-primary);
   color: var(--color-text-inverse);
-  transition: background-color 0.25s ease;
 }
 
 .project-card:hover .banner-primary,
@@ -472,7 +463,6 @@ textarea:focus-visible {
 .project-card:hover .banner-slate {
   background-color: var(--color-primary-dark);
 }
-
 
 .project-body {
   padding: var(--space-lg);
@@ -509,13 +499,11 @@ textarea:focus-visible {
   padding: 7px var(--space-md);
   border: 1px solid var(--color-primary);
   border-radius: var(--radius-md);
-  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .project-link::after {
   content: "\2192";
   display: inline-block;
-  transition: transform 0.2s ease;
 }
 
 .project-link:hover,
@@ -525,12 +513,9 @@ textarea:focus-visible {
   box-shadow: var(--shadow-card);
 }
 
-.project-link:hover::after {
-  transform: translateX(3px);
-}
-
 .project-link:active {
-  transform: translateY(1px);
+  background-color: var(--color-primary-dark);
+  box-shadow: none;
 }
 
 .contact-layout {
@@ -608,7 +593,6 @@ textarea:focus-visible {
   border-radius: var(--radius-md);
   padding: var(--space-sm);
   width: 100%;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .form-group input:hover:not(:disabled),
@@ -653,7 +637,6 @@ textarea:focus-visible {
   padding: var(--space-sm) var(--space-lg);
   cursor: pointer;
   width: fit-content;
-  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .submit-button:hover:not(:disabled),
@@ -663,7 +646,7 @@ textarea:focus-visible {
 }
 
 .submit-button:active:not(:disabled) {
-  transform: translateY(1px);
+  background-color: var(--color-secondary);
   box-shadow: none;
 }
 
@@ -686,7 +669,6 @@ textarea:focus-visible {
   border-radius: var(--radius-md);
   padding: var(--space-sm) var(--space-lg);
   cursor: pointer;
-  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.15s ease;
 }
 
 .reset-button:hover,
@@ -697,7 +679,7 @@ textarea:focus-visible {
 }
 
 .reset-button:active {
-  transform: translateY(1px);
+  background-color: var(--color-surface-tint);
 }
 
 .contact-info-card {
@@ -796,7 +778,6 @@ textarea:focus-visible {
 .footer-links a:visited {
   color: var(--color-text-muted);
   text-decoration: none;
-  transition: color 0.2s ease;
 }
 
 .footer-links a:hover,
@@ -815,7 +796,6 @@ textarea:focus-visible {
   text-decoration: none;
   padding: var(--space-xs) var(--space-md);
   border-radius: var(--radius-md);
-  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
 }
 
 .top-button:hover,
@@ -828,7 +808,7 @@ textarea:focus-visible {
 }
 
 .top-button:active {
-  transform: translateY(1px);
+  background-color: var(--color-primary-dark);
   box-shadow: none;
 }
 
