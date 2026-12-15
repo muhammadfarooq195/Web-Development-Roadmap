@@ -1,12 +1,158 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JS TRIAL </title>
-    <script src="script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly project cost estimate from Nova Creative Studio.">
+  <title>Project Cost Estimator | Nova Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>hey i am a new student of web development and i am learning javascript.</h1>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Nova Creative Studio home">
+        <span class="brand-mark">N</span>
+        <span>nova<span class="brand-light">creative</span></span>
+      </a>
+      <span class="topbar-label">PROJECT ESTIMATE <span class="status-dot"></span></span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> CLEAR PRICING. CREATIVE RESULTS.</p>
+        <h1>Good ideas deserve<br><span>great execution.</span></h1>
+        <p class="hero-description">A simple, transparent breakdown of your design project investment. No surprises, just thoughtful creative work.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-core"><span>N</span></div>
+        <span class="art-spark spark-one">✳</span>
+        <span class="art-spark spark-two">✦</span>
+        <span class="art-caption">IDEAS<br>IN MOTION</span>
+      </div>
+    </section>
+
+    <section class="estimate-layout" aria-label="Project estimate">
+      <article class="card details-card">
+        <div class="section-heading">
+          <div>
+            <p class="card-kicker">YOUR PROJECT</p>
+            <h2>Estimate details</h2>
+          </div>
+          <span class="step-number">01 / 02</span>
+        </div>
+
+        <div class="client-panel">
+          <div class="avatar">JD</div>
+          <div>
+            <p class="muted-label">PREPARED FOR</p>
+            <h3 id="clientGreeting">Hello, Jordan!</h3>
+            <p class="client-note">Your creative project starts here.</p>
+          </div>
+          <span class="client-check">✓</span>
+        </div>
+
+        <div class="service-row">
+          <div class="service-icon">✳</div>
+          <div class="service-copy">
+            <h3>Brand & Visual Design</h3>
+            <p>Creative design service</p>
+          </div>
+          <span class="service-tag">DESIGN</span>
+        </div>
+
+        <div class="line-items">
+          <div class="line-item">
+            <div>
+              <span class="item-title">Design time</span>
+              <span class="item-detail" id="hoursDetail">12 hours × $65 / hour</span>
+            </div>
+            <strong id="designCost">$780</strong>
+          </div>
+
+          <div class="line-item">
+            <div>
+              <span class="item-title">Asset license fee</span>
+              <span class="item-detail">Premium fonts & stock assets</span>
+            </div>
+            <strong id="assetCost">$45</strong>
+          </div>
+
+          <div class="line-item">
+            <div>
+              <span class="item-title">Express delivery</span>
+              <span class="item-detail" id="deliveryDetail">Included — priority turnaround</span>
+            </div>
+            <strong id="deliveryCost">$100</strong>
+          </div>
+        </div>
+
+        <div class="subtotal-row">
+          <span>Subtotal</span>
+          <strong id="subtotalAmount">$825</strong>
+        </div>
+      </article>
+
+      <aside class="card total-card">
+        <div class="total-top">
+          <div class="section-heading">
+            <div>
+              <p class="card-kicker">THE INVESTMENT</p>
+              <h2>Your estimate</h2>
+            </div>
+            <span class="estimate-icon">↗</span>
+          </div>
+
+          <p class="total-intro">A clear starting point for bringing your vision to life.</p>
+          <p class="total-label">ESTIMATED PROJECT TOTAL</p>
+
+          <div class="total-price">
+            <span class="currency">$</span>
+            <span id="finalEstimate">925</span>
+            <span class="price-decimal">.00</span>
+          </div>
+
+          <span class="estimate-status"><span></span> Estimate calculated</span>
+        </div>
+
+        <div class="total-bottom">
+          <div class="included-heading"><span class="included-check">✓</span> WHAT'S INCLUDED</div>
+
+          <ul>
+            <li><span>✓</span> Dedicated design time</li>
+            <li><span>✓</span> Licensed creative assets</li>
+            <li><span>✓</span> Express delivery service</li>
+          </ul>
+
+          <div class="note-box">
+            <span class="note-icon">i</span>
+            <p>This is a sample estimate for learning purposes. Final pricing may vary based on project requirements.</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="bottom-note">
+      <div class="bottom-symbol">✳</div>
+      <p>
+        <strong>Made with clarity by Nova Creative Studio.</strong>
+        <br>
+        Great work begins with a clear plan.
+      </p>
+      <span class="bottom-year">CREATIVE PARTNERS<br>2026</span>
+    </section>
+
+    <footer>
+      © 2026 NOVA CREATIVE STUDIO
+      <span>•</span>
+      DESIGNED WITH PURPOSE
+    </footer>
+  </main>
 </body>
 </html>
