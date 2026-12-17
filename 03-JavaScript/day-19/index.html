@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 19 — Reusable JavaScript Functions | Barakode</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <span class="brand">Barakode<span class="brand-dot">.</span>Functions</span>
+      <span class="badge">Week 4 • Day 19</span>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-row">
+      <div>
+        <h1>Reusable Service &amp; Validation Functions</h1>
+        <p class="subtitle">Pure functions, default parameters, arrow functions, scope, and callbacks in action.</p>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">Active Category Filter</span>
+        <strong id="active-category">—</strong>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+      <article class="card kpi-card">
+        <span class="kpi-label">Catalog Services</span>
+        <strong class="kpi-value" id="total-services">0</strong>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Filtered Matches</span>
+        <strong class="kpi-value" id="filtered-count">0</strong>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Filtered Bundle Total</span>
+        <strong class="kpi-value accent-teal" id="filtered-total">$0.00</strong>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">VIP Discounted Total (Callback)</span>
+        <strong class="kpi-value accent-blue" id="discounted-total">$0.00</strong>
+      </article>
+    </section>
+
+    <section class="workspace-grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>1. Filtered &amp; Formatted Services</h2>
+          <span class="tag">filterServices + formatPrice</span>
+        </div>
+        <pre class="output-box" id="service-output"></pre>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>2. Contact Details Validation Check</h2>
+          <span class="tag">Pure Function</span>
+        </div>
+        <div class="validation-stack">
+          <div class="validation-item valid-box">
+            <span class="val-title">Test Case A — Valid Client Submission</span>
+            <p class="val-result" id="valid-contact-result"></p>
+          </div>
+          <div class="validation-item invalid-box">
+            <span class="val-title">Test Case B — Incomplete Client Submission</span>
+            <p class="val-result" id="invalid-contact-result"></p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
