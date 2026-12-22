@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 20 — Interactive Service Filter &amp; Contact Form | Barakode</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <span class="brand">Barakode<span class="brand-dot">.</span>Portal</span>
+      <span class="badge">Week 4 • Day 20</span>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-row">
+      <div>
+        <h1>Interactive Services &amp; Client Inquiry</h1>
+        <p class="subtitle">DOM events, event delegation, inline form validation, and live confirmation states.</p>
+      </div>
+      <div class="count-pill">
+        <span>Showing Services</span>
+        <strong id="visible-count">0 / 0</strong>
+      </div>
+    </section>
+
+    <section class="layout-grid">
+      <div class="services-panel">
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter services by category">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-category="Marketing">Marketing</button>
+          <button type="button" class="filter-btn" data-category="Performance">Performance</button>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+
+      <aside class="card form-card">
+        <div id="form-wrapper">
+          <h2>Request a Project Quote</h2>
+          <p class="form-hint">Fill out the details below. All fields are validated inline.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="field-group">
+              <label for="client-name">Full Name</label>
+              <input type="text" id="client-name" name="clientName" placeholder="e.g. Usman Ali">
+              <small class="error-msg" id="error-name"></small>
+            </div>
+
+            <div class="field-group">
+              <label for="client-email">Work Email</label>
+              <input type="email" id="client-email" name="clientEmail" placeholder="usman@company.com">
+              <small class="error-msg" id="error-email"></small>
+            </div>
+
+            <div class="field-group">
+              <label for="service-select">Select Service</label>
+              <select id="service-select" name="serviceSelect">
+                <option value="">Choose a service...</option>
+                <option value="Landing Page Design">Landing Page Design ($350.00)</option>
+                <option value="Next.js Web App">Next.js Web App ($1200.00)</option>
+                <option value="Technical SEO Audit">Technical SEO Audit ($250.00)</option>
+                <option value="UI Design System">UI Design System ($600.00)</option>
+                <option value="Speed Optimization">Speed Optimization ($300.00)</option>
+              </select>
+              <small class="error-msg" id="error-service"></small>
+            </div>
+
+            <div class="field-group">
+              <label for="client-message">Project Details</label>
+              <textarea id="client-message" name="clientMessage" rows="3" placeholder="Briefly describe your project goals..."></textarea>
+              <small class="error-msg" id="error-message"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Inquiry</button>
+          </form>
+        </div>
+
+        <div id="confirmation-box" class="confirmation-box hidden">
+          <div class="check-circle">&#10003;</div>
+          <h2>Inquiry Confirmed</h2>
+          <p id="confirmation-summary"></p>
+          <button type="button" id="reset-form-btn" class="secondary-btn">Send Another Inquiry</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
