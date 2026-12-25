@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Barakode Client Portal",
+    "category": "Next.js",
+    "client": "Barakode Internal",
+    "status": "Completed",
+    "summary": "Multi-page client dashboard with reusable UI tokens and responsive layouts."
+  },
+  {
+    "id": 2,
+    "title": "FinLedger Analytics UI",
+    "category": "React",
+    "client": "FinLedger Corp",
+    "status": "In Progress",
+    "summary": "Interactive expense tracker and real-time portfolio breakdown cards."
+  },
+  {
+    "id": 3,
+    "title": "GreenCart Storefront",
+    "category": "Frontend",
+    "client": "GreenCart Retail",
+    "status": "Completed",
+    "summary": "High-contrast accessible e-commerce product grid with fast category filtering."
+  },
+  {
+    "id": 4,
+    "title": "MediCare Booking Flow",
+    "category": "UI Polish",
+    "client": "MediCare Clinics",
+    "status": "Review",
+    "summary": "Multi-step patient appointment form with inline validation and keyboard focus."
+  }
+]
