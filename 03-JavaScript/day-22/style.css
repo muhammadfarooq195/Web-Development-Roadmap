@@ -329,3 +329,32 @@ h1 {
 .hidden {
   display: none;
 }
+
+.footer {
+    margin-top: 50px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding: 24px 0;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.footer-inner span {
+    font-size: 13px;
+    color: var(--header-text);
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

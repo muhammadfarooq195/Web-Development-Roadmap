@@ -1,68 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 22 — Fetch JSON &amp; Request States | Barakode</title>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="script.js"></script>
-</head>
-<body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <span class="brand">Barakode<span class="brand-dot">.</span>Fetch</span>
-      <span class="badge">Week 5 • Day 22</span>
-    </div>
-  </header>
-
-  <main class="container main-content">
-    <section class="intro-row">
-      <div>
-        <h1>Sample Projects JSON Loader</h1>
-        <p class="subtitle">Loading local JSON via fetch(), async/await, and handling all UI states.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 22 — Fetch JSON &amp; Request States | Barakode</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <span class="brand">Barakode<span class="brand-dot">.</span>Fetch</span>
+        <span class="badge">Week 5 • Day 22</span>
       </div>
-      <div class="status-pill">
-        <span>Request State</span>
-        <strong id="request-status">LOADING</strong>
+    </header>
+
+    <main class="container main-content">
+      <section class="intro-row">
+        <div>
+          <h1>Sample Projects JSON Loader</h1>
+          <p class="subtitle">
+            Loading local JSON via fetch(), async/await, and handling all UI
+            states.
+          </p>
+        </div>
+        <div class="status-pill">
+          <span>Request State</span>
+          <strong id="request-status">LOADING</strong>
+        </div>
+      </section>
+
+      <section class="card control-bar">
+        <div class="btn-group">
+          <button type="button" id="load-valid-btn" class="primary-btn">
+            Load Projects (JSON)
+          </button>
+          <button type="button" id="load-empty-btn" class="outline-btn">
+            Simulate Empty State
+          </button>
+          <button type="button" id="load-error-btn" class="outline-btn">
+            Simulate 404 Error
+          </button>
+        </div>
+        <span class="endpoint-tag" id="endpoint-label"
+          >GET ./data/projects.json</span
+        >
+      </section>
+
+      <section id="loading-state" class="card state-box">
+        <div class="spinner"></div>
+        <h2>Fetching Projects...</h2>
+        <p>Reading local JSON endpoint with async/await.</p>
+      </section>
+
+      <section id="empty-state" class="card state-box hidden">
+        <div class="empty-icon">0</div>
+        <h2>No Projects Found</h2>
+        <p>
+          The JSON endpoint returned an empty list ([]). Try loading the full
+          projects dataset.
+        </p>
+        <button
+          type="button"
+          id="reload-from-empty-btn"
+          class="primary-btn state-btn"
+        >
+          Load Sample Projects
+        </button>
+      </section>
+
+      <section id="error-state" class="card state-box error-box hidden">
+        <div class="error-icon">!</div>
+        <h2>Failed to Load Projects</h2>
+        <p id="error-message">Unable to fetch JSON data.</p>
+        <button type="button" id="retry-btn" class="primary-btn state-btn">
+          Retry Request
+        </button>
+      </section>
+
+      <section id="success-state" class="success-section hidden">
+        <div class="summary-bar">
+          <span id="projects-count">0 Projects Loaded</span>
+          <strong>Source: Local JSON</strong>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 Barakode. All rights reserved.</span>
+        <span>Built with HTML, CSS & JavaScript Fetch API.</span>
       </div>
-    </section>
-
-    <section class="card control-bar">
-      <div class="btn-group">
-        <button type="button" id="load-valid-btn" class="primary-btn">Load Projects (JSON)</button>
-        <button type="button" id="load-empty-btn" class="outline-btn">Simulate Empty State</button>
-        <button type="button" id="load-error-btn" class="outline-btn">Simulate 404 Error</button>
-      </div>
-      <span class="endpoint-tag" id="endpoint-label">GET ./data/projects.json</span>
-    </section>
-
-    <section id="loading-state" class="card state-box">
-      <div class="spinner"></div>
-      <h2>Fetching Projects...</h2>
-      <p>Reading local JSON endpoint with async/await.</p>
-    </section>
-
-    <section id="empty-state" class="card state-box hidden">
-      <div class="empty-icon">0</div>
-      <h2>No Projects Found</h2>
-      <p>The JSON endpoint returned an empty list ([]). Try loading the full projects dataset.</p>
-      <button type="button" id="reload-from-empty-btn" class="primary-btn state-btn">Load Sample Projects</button>
-    </section>
-
-    <section id="error-state" class="card state-box error-box hidden">
-      <div class="error-icon">!</div>
-      <h2>Failed to Load Projects</h2>
-      <p id="error-message">Unable to fetch JSON data.</p>
-      <button type="button" id="retry-btn" class="primary-btn state-btn">Retry Request</button>
-    </section>
-
-    <section id="success-state" class="success-section hidden">
-      <div class="summary-bar">
-        <span id="projects-count">0 Projects Loaded</span>
-        <strong>Source: Local JSON</strong>
-      </div>
-      <div class="projects-grid" id="projects-grid"></div>
-    </section>
-  </main>
-</body>
+    </footer>
+  </body>
 </html>

@@ -1,34 +1,82 @@
 [
-  {
-    "id": 1,
-    "title": "Barakode Client Portal",
-    "category": "Next.js",
-    "client": "Barakode Internal",
-    "status": "Completed",
-    "summary": "Multi-page client dashboard with reusable UI tokens and responsive layouts."
-  },
-  {
-    "id": 2,
-    "title": "FinLedger Analytics UI",
-    "category": "React",
-    "client": "FinLedger Corp",
-    "status": "In Progress",
-    "summary": "Interactive expense tracker and real-time portfolio breakdown cards."
-  },
-  {
-    "id": 3,
-    "title": "GreenCart Storefront",
-    "category": "Frontend",
-    "client": "GreenCart Retail",
-    "status": "Completed",
-    "summary": "High-contrast accessible e-commerce product grid with fast category filtering."
-  },
-  {
-    "id": 4,
-    "title": "MediCare Booking Flow",
-    "category": "UI Polish",
-    "client": "MediCare Clinics",
-    "status": "Review",
-    "summary": "Multi-step patient appointment form with inline validation and keyboard focus."
-  }
+    {
+        "id": 1,
+        "title": "Barakode Client Portal",
+        "category": "Next.js",
+        "client": "Barakode Internal",
+        "status": "Completed",
+        "summary": "Multi-page client dashboard with reusable UI tokens and responsive layouts."
+    },
+    {
+        "id": 2,
+        "title": "FinLedger Analytics UI",
+        "category": "React",
+        "client": "FinLedger Corp",
+        "status": "In Progress",
+        "summary": "Interactive expense tracker and real-time portfolio breakdown cards."
+    },
+    {
+        "id": 3,
+        "title": "GreenCart Storefront",
+        "category": "Frontend",
+        "client": "GreenCart Retail",
+        "status": "Completed",
+        "summary": "High-contrast accessible e-commerce product grid with fast category filtering."
+    },
+    {
+        "id": 4,
+        "title": "MediCare Booking Flow",
+        "category": "UI Polish",
+        "client": "MediCare Clinics",
+        "status": "Review",
+        "summary": "Multi-step patient appointment form with inline validation and keyboard focus."
+    },
+    {
+        "id": 5,
+        "title": "TravelEase Booking Platform",
+        "category": "React",
+        "client": "TravelEase",
+        "status": "Completed",
+        "summary": "Responsive travel booking interface with destination cards and package details."
+    },
+    {
+        "id": 6,
+        "title": "EduTrack Learning Dashboard",
+        "category": "Next.js",
+        "client": "EduTrack Academy",
+        "status": "In Progress",
+        "summary": "Student dashboard displaying courses, learning progress, and upcoming lessons."
+    },
+    {
+        "id": 7,
+        "title": "ShopSphere E-Commerce",
+        "category": "Frontend",
+        "client": "ShopSphere Retail",
+        "status": "Completed",
+        "summary": "Modern online storefront with product cards, category navigation, and shopping features."
+    },
+    {
+        "id": 8,
+        "title": "TaskFlow Management App",
+        "category": "JavaScript",
+        "client": "TaskFlow Solutions",
+        "status": "Review",
+        "summary": "Task management interface with project tracking and organized task lists."
+    },
+    {
+        "id": 9,
+        "title": "FitPulse Fitness Dashboard",
+        "category": "UI Design",
+        "client": "FitPulse Studio",
+        "status": "In Progress",
+        "summary": "Fitness dashboard showing workout activity, weekly goals, and performance insights."
+    },
+    {
+        "id": 10,
+        "title": "FoodHub Restaurant Website",
+        "category": "Frontend",
+        "client": "FoodHub",
+        "status": "Completed",
+        "summary": "Restaurant website featuring menu sections, featured dishes, and online ordering information."
+    }
 ]
