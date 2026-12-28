@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barakode Service Planner — Persistent Client Portal</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <span class="brand-name">Barakode<span class="brand-accent">.</span>Planner</span>
+        <span class="brand-tagline">Client Service Selection Portal</span>
+      </div>
+      <span class="week-pill">Week 5 • Day 23</span>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <section class="hero-bar">
+      <div>
+        <h1>Select &amp; Persist Your Project Services</h1>
+        <p class="hero-subtitle">Choose services below. Your selection is validated and saved automatically in browser localStorage.</p>
+      </div>
+      <div class="test-actions">
+        <button type="button" id="corrupt-storage-btn" class="btn-secondary">Simulate Corrupted Data</button>
+        <button type="button" id="clear-storage-btn" class="btn-danger-outline">Clear Saved Data</button>
+      </div>
+    </section>
+
+    <div id="recovery-banner" class="alert-banner hidden" role="alert">
+      <div class="alert-content">
+        <strong id="alert-title">Storage Recovery Notice</strong>
+        <p id="alert-message">Malformed data was detected in localStorage and safely reset.</p>
+      </div>
+      <button type="button" id="dismiss-banner-btn" class="btn-dismiss" aria-label="Dismiss notice">Dismiss</button>
+    </div>
+
+    <div class="workspace-grid">
+      <section class="catalog-section" aria-labelledby="catalog-heading">
+        <div class="section-head">
+          <h2 id="catalog-heading">Available Barakode Services</h2>
+          <span id="catalog-count" class="count-badge">8 Services</span>
+        </div>
+        <div id="services-grid" class="services-grid"></div>
+      </section>
+
+      <aside class="summary-panel" aria-labelledby="summary-heading">
+        <div class="summary-head">
+          <h2 id="summary-heading">Your Selected Services</h2>
+          <span id="selected-count" class="selected-pill">0 Selected</span>
+        </div>
+
+        <p id="empty-selection-msg" class="empty-note">No services selected yet. Click "Select Service" on any card to save it to localStorage.</p>
+
+        <ul id="selected-list" class="selected-list"></ul>
+
+        <div class="summary-footer">
+          <div class="total-row">
+            <span>Estimated Total</span>
+            <strong id="total-price">$0.00</strong>
+          </div>
+          <p class="storage-hint">Status: <span id="storage-status">Synced with localStorage</span></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Barakode Technologies • Frontend Developer Roadmap (Day 23 — LocalStorage &amp; Error Recovery)</p>
+      <span class="footer-note">Client-Side Persistence Demo</span>
+    </div>
+  </footer>
+</body>
+</html>
